@@ -1,7 +1,7 @@
-account {'ok': True, 'days_fetched': 4, 'followers': 282390, 'sec': 8}
-media {'ok': True, 'posts': 172, 'insights_updated': 31, 'sec': 20}
-stories {'ok': True, 'live_now': 2, 'total': 199, 'sec': 4}
-audience {'ok': True, 'sec': 5}
+account {'ok': True, 'days_fetched': 4, 'followers': 282469, 'sec': 8}
+media {'ok': True, 'posts': 172, 'insights_updated': 31, 'sec': 18}
+stories {'ok': True, 'live_now': 3, 'total': 202, 'sec': 6}
+audience {'ok': True, 'sec': 4}
 Traceback (most recent call last):
   File "/home/runner/work/bellissimo-instagram/bellissimo-instagram/collector/collect.py", line 60, in run
     info = fn() or {}; STATUS['blocks'][name] = {'ok': True, **info}
@@ -15,15 +15,7 @@ Traceback (most recent call last):
   File "/home/runner/work/bellissimo-instagram/bellissimo-instagram/collector/collect.py", line 30, in get
     raise RuntimeError(e.get('message', '')[:200].replace(TOKEN, '***'))
 RuntimeError: Unsupported get request. Object with ID '18152437828559754' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at 
-comments {'ok': False, 'error': "Unsupported get request. Object with ID '18152437828559754' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at ", 'sec': 39}
-tags {'ok': True, 'tags': 198, 'sec': 21}
+comments {'ok': False, 'error': "Unsupported get request. Object with ID '18152437828559754' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at ", 'sec': 33}
+tags {'ok': True, 'tags': 198, 'sec': 22}
 competitors {'ok': True, 'accounts': 6, 'sec': 4}
-Traceback (most recent call last):
-  File "/home/runner/work/bellissimo-instagram/bellissimo-instagram/collector/collect.py", line 60, in run
-    info = fn() or {}; STATUS['blocks'][name] = {'ok': True, **info}
-           ^^^^
-  File "/home/runner/work/bellissimo-instagram/bellissimo-instagram/collector/collect.py", line 295, in ads
-    if 'error' in d: raise RuntimeError(d['error'].get('message', '')[:200])
-                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-RuntimeError: Service temporarily unavailable
-ads {'ok': False, 'error': 'Service temporarily unavailable', 'sec': 12}
+ads {'ok': True, 'ads_checked': 1687, 'posts_in_ads': 47, 'sec': 40}

@@ -1,49 +1,49 @@
 {
- "started": "2026-12-09T23:00+05:00",
+ "started": "2026-12-10T13:53+05:00",
  "blocks": {
   "stories": {
    "ok": true,
-   "live_now": 2,
-   "total": 212,
-   "sec": 4
+   "live_now": 1,
+   "total": 213,
+   "sec": 2
   },
   "audience": {
    "ok": true,
-   "sec": 4
+   "sec": 6
   },
   "tags": {
    "ok": true,
-   "tags": 206,
-   "sec": 28
+   "tags": 207,
+   "sec": 18
   },
   "competitors": {
    "ok": true,
    "accounts": 6,
-   "sec": 7
+   "sec": 4
   },
   "media": {
    "ok": true,
    "posts": 177,
    "insights_updated": 35,
-   "sec": 18
+   "sec": 15
   },
   "account": {
    "ok": true,
    "days_fetched": 4,
-   "followers": 282646,
-   "sec": 7
+   "followers": 282630,
+   "sec": 4
   },
   "comments": {
    "ok": false,
    "error": "Unsupported get request. Object with ID '18152437828559754' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at ",
-   "sec": 28
+   "sec": 20
   },
   "ads": {
    "ok": true,
    "ads_checked": 1687,
    "posts_in_ads": 47,
-   "sec": 60
+   "sec": 48
   }
  },
- "finished": "2026-12-09T23:03+05:00"
+ "finished": "2026-12-10T13:55+05:00"
 }

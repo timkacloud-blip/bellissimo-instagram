@@ -1,11 +1,11 @@
 {
- "started": "2026-12-17T11:05+05:00",
+ "started": "2026-12-17T20:11+05:00",
  "blocks": {
   "stories": {
    "ok": true,
-   "live_now": 1,
-   "total": 239,
-   "sec": 2
+   "live_now": 8,
+   "total": 246,
+   "sec": 17
   },
   "audience": {
    "ok": true,
@@ -13,25 +13,25 @@
   },
   "tags": {
    "ok": true,
-   "tags": 223,
-   "sec": 25
+   "tags": 225,
+   "sec": 29
   },
   "competitors": {
    "ok": true,
    "accounts": 6,
-   "sec": 5
+   "sec": 4
   },
   "media": {
    "ok": true,
-   "posts": 182,
+   "posts": 183,
    "insights_updated": 33,
-   "sec": 20
+   "sec": 22
   },
   "account": {
    "ok": true,
    "days_fetched": 4,
-   "followers": 282764,
-   "sec": 8
+   "followers": 282775,
+   "sec": 9
   },
   "comments": {
    "ok": false,
@@ -42,8 +42,8 @@
    "ok": true,
    "ads_checked": 1687,
    "posts_in_ads": 47,
-   "sec": 50
+   "sec": 48
   }
  },
- "finished": "2026-12-17T11:08+05:00"
+ "finished": "2026-12-17T20:14+05:00"
 }

@@ -1,6 +1,6 @@
-account {'ok': True, 'days_fetched': 4, 'followers': 282799, 'sec': 7}
-media {'ok': True, 'posts': 183, 'insights_updated': 33, 'sec': 20}
-stories {'ok': True, 'live_now': 7, 'total': 246, 'sec': 11}
+account {'ok': True, 'days_fetched': 4, 'followers': 282855, 'sec': 9}
+media {'ok': True, 'posts': 184, 'insights_updated': 33, 'sec': 18}
+stories {'ok': True, 'live_now': 3, 'total': 249, 'sec': 7}
 audience {'ok': True, 'sec': 5}
 Traceback (most recent call last):
   File "/home/runner/work/bellissimo-instagram/bellissimo-instagram/collector/collect.py", line 60, in run
@@ -15,7 +15,7 @@ Traceback (most recent call last):
   File "/home/runner/work/bellissimo-instagram/bellissimo-instagram/collector/collect.py", line 30, in get
     raise RuntimeError(e.get('message', '')[:200].replace(TOKEN, '***'))
 RuntimeError: Unsupported get request. Object with ID '18152437828559754' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at 
-comments {'ok': False, 'error': "Unsupported get request. Object with ID '18152437828559754' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at ", 'sec': 26}
-tags {'ok': True, 'tags': 225, 'sec': 19}
-competitors {'ok': True, 'accounts': 6, 'sec': 4}
-ads {'ok': True, 'ads_checked': 1687, 'posts_in_ads': 47, 'sec': 70}
+comments {'ok': False, 'error': "Unsupported get request. Object with ID '18152437828559754' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at ", 'sec': 27}
+tags {'ok': True, 'tags': 226, 'sec': 26}
+competitors {'ok': True, 'accounts': 6, 'sec': 3}
+ads {'ok': True, 'ads_checked': 1687, 'posts_in_ads': 47, 'sec': 48}

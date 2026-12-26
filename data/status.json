@@ -1,5 +1,5 @@
 {
- "started": "2026-12-27T01:11+05:00",
+ "started": "2026-12-27T04:45+05:00",
  "blocks": {
   "stories": {
    "ok": true,
@@ -9,7 +9,7 @@
   },
   "audience": {
    "ok": true,
-   "sec": 2
+   "sec": 3
   },
   "tags": {
    "ok": true,
@@ -25,24 +25,25 @@
    "ok": true,
    "posts": 190,
    "insights_updated": 30,
-   "sec": 9
+   "sec": 14
   },
   "account": {
    "ok": true,
    "days_fetched": 4,
-   "followers": 284113,
+   "followers": 284122,
    "sec": 5
   },
   "comments": {
    "ok": false,
    "error": "Unsupported get request. Object with ID '18152437828559754' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at ",
-   "sec": 13
+   "sec": 19
   },
   "ads": {
-   "ok": false,
-   "error": "Application request limit reached",
-   "sec": 25
+   "ok": true,
+   "ads_checked": 1738,
+   "posts_in_ads": 47,
+   "sec": 44
   }
  },
- "finished": "2026-12-27T01:13+05:00"
+ "finished": "2026-12-27T04:47+05:00"
 }

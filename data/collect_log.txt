@@ -1,11 +1,7 @@
-account {'ok': True, 'days_fetched': 4, 'followers': 284073, 'sec': 6}
-media {'ok': True, 'posts': 190, 'insights_updated': 30, 'sec': 19}
-story fail 18113979473210319 (#10) Not enough viewers for the media to show insights
-story fail 18044989637845468 (#10) Not enough viewers for the media to show insights
-story fail 18119610482272628 (#10) Not enough viewers for the media to show insights
-story fail 17971517576983122 'total_value'
-stories {'ok': True, 'live_now': 11, 'total': 303, 'sec': 18}
-audience {'ok': True, 'sec': 4}
+account {'ok': True, 'days_fetched': 4, 'followers': 284113, 'sec': 5}
+media {'ok': True, 'posts': 190, 'insights_updated': 30, 'sec': 9}
+stories {'ok': True, 'live_now': 15, 'total': 303, 'sec': 18}
+audience {'ok': True, 'sec': 2}
 Traceback (most recent call last):
   File "/home/runner/work/bellissimo-instagram/bellissimo-instagram/collector/collect.py", line 60, in run
     info = fn() or {}; STATUS['blocks'][name] = {'ok': True, **info}
@@ -19,7 +15,15 @@ Traceback (most recent call last):
   File "/home/runner/work/bellissimo-instagram/bellissimo-instagram/collector/collect.py", line 30, in get
     raise RuntimeError(e.get('message', '')[:200].replace(TOKEN, '***'))
 RuntimeError: Unsupported get request. Object with ID '18152437828559754' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at 
-comments {'ok': False, 'error': "Unsupported get request. Object with ID '18152437828559754' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at ", 'sec': 17}
-tags {'ok': True, 'tags': 249, 'sec': 22}
-competitors {'ok': True, 'accounts': 6, 'sec': 3}
-ads {'ok': True, 'ads_checked': 1738, 'posts_in_ads': 47, 'sec': 51}
+comments {'ok': False, 'error': "Unsupported get request. Object with ID '18152437828559754' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at ", 'sec': 13}
+tags {'ok': True, 'tags': 249, 'sec': 19}
+competitors {'ok': True, 'accounts': 6, 'sec': 2}
+Traceback (most recent call last):
+  File "/home/runner/work/bellissimo-instagram/bellissimo-instagram/collector/collect.py", line 60, in run
+    info = fn() or {}; STATUS['blocks'][name] = {'ok': True, **info}
+           ^^^^
+  File "/home/runner/work/bellissimo-instagram/bellissimo-instagram/collector/collect.py", line 295, in ads
+    if 'error' in d: raise RuntimeError(d['error'].get('message', '')[:200])
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Application request limit reached
+ads {'ok': False, 'error': 'Application request limit reached', 'sec': 25}
